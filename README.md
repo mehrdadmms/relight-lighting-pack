@@ -15,6 +15,7 @@ Pick a look, hand its image to the agent together with your clip, and the agent 
 | `looks/` | 38 reference images, 16:9 JPEG, one per look (01–23 at 2672×1504, 24–38 at 1360×768) |
 | `grid-1.jpg`, `grid-2.jpg` | Every look on two sheets, in number order (01–19 and 20–38) |
 | `prompt.md` | The relight prompt, ready to paste |
+| `examples/` | One worked example: a relit interview clip and the exact prompt that made it |
 | `LICENSE` | MIT |
 
 Every image shows the same AI-generated model in the same pose on a plain background, so what changes from one image to the next is the light. She is not a real person.
@@ -41,6 +42,21 @@ A relight redraws every frame. It follows your clip closely, but it is a new ren
 - **Say the direction in the prompt.** The image carries colour, contrast and hardness well. If the side matters ("key from the window on the right"), write it in the `[STYLE]` block.
 - **Keep the camera locked** in the prompt unless your clip moves.
 - **Moving light** such as police lights, lightning or fire flicker cannot come from a still image. Describe it in the prompt instead.
+
+## Example
+
+Original on top, relight below. Click the image to play the 14-second clip.
+
+[![Interview clip, original above and golden hard-light relight below](examples/interview-relight.jpg)](examples/interview-relight.mp4)
+
+- **Video:** [`examples/interview-relight.mp4`](examples/interview-relight.mp4), silent, 1280×1440.
+- **Prompt, exactly as sent:** [`examples/interview-relight-prompt.md`](examples/interview-relight-prompt.md)
+- **Settings:** Seedance 2.5, 720p, 15 seconds.
+- **Light:** this example was made before the pack existed, with a golden hard-light reference. The closest look in the pack is `02 Late Sun Rembrandt`.
+
+What it shows honestly: the gestures land at the same moments as the original and the light changes completely, but it is a re-render. A knitted texture appears behind his shoulder that is not in the source clip.
+
+The source footage is an interview recorded by Web3 Working Group ([original video](https://www.youtube.com/watch?v=qUH7IoEApz8)). It is shown here as an example only and is not covered by this repository's MIT license.
 
 ## The looks
 
@@ -114,3 +130,5 @@ All 38 images were generated with Livepeer Agent from one master image of the mo
 ## License
 
 MIT. See [`LICENSE`](LICENSE). Use the images and the prompt in your own work, commercial or not.
+
+The MIT license covers the images in `looks/`, the grids and the prompts. It does not cover the source footage in `examples/interview-relight.mp4`, which belongs to its original publisher.
