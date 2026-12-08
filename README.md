@@ -4,14 +4,16 @@
 
 Pick a look, hand its image to the agent together with your clip, and the agent re-renders the clip in that light.
 
-![All 38 looks](grid.jpg)
+![Looks 01 to 19](grid-1.jpg)
+
+![Looks 20 to 38](grid-2.jpg)
 
 ## What is in here
 
 | Path | What |
 |---|---|
 | `looks/` | 38 reference images, 16:9 JPEG, one per look (01–23 at 2672×1504, 24–38 at 1360×768) |
-| `grid.jpg` | Every look on one sheet, with names |
+| `grid-1.jpg`, `grid-2.jpg` | Every look on two sheets, in number order (01–19 and 20–38) |
 | `prompt.md` | The relight prompt, ready to paste |
 | `LICENSE` | MIT |
 
