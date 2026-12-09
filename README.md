@@ -45,11 +45,11 @@ A relight redraws every frame. It follows your clip closely, but it is a new ren
 
 ## Example
 
-Original on top, relight below. Click the image to play the 14-second clip.
+Original on top, relight below. The 14-second clip plays here on a loop.
 
-[![Interview clip, original above and golden hard-light relight below](examples/interview-relight.jpg)](examples/interview-relight.mp4)
+![Interview clip playing, original above and golden hard-light relight below](examples/interview-relight.gif)
 
-- **Video:** [`examples/interview-relight.mp4`](examples/interview-relight.mp4), silent, 1280×1440.
+- **Full-quality video:** [download `interview-relight.mp4`](examples/interview-relight.mp4?raw=true), silent, 1280×1440.
 - **Prompt, exactly as sent:** [`examples/interview-relight-prompt.md`](examples/interview-relight-prompt.md)
 - **Settings:** Seedance 2.5, 720p, 15 seconds.
 - **Light:** this example was made before the pack existed, with a golden hard-light reference. The closest look in the pack is `02 Late Sun Rembrandt`.
@@ -131,4 +131,4 @@ All 38 images were generated with Livepeer Agent from one master image of the mo
 
 MIT. See [`LICENSE`](LICENSE). Use the images and the prompt in your own work, commercial or not.
 
-The MIT license covers the images in `looks/`, the grids and the prompts. It does not cover the source footage in `examples/interview-relight.mp4`, which belongs to its original publisher.
+The MIT license covers the images in `looks/`, the grids and the prompts. It does not cover the source footage in `examples/interview-relight.mp4` and `examples/interview-relight.gif`, which belongs to its original publisher.
